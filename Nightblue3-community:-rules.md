@@ -3,15 +3,15 @@ These are the rules and guidelines for the [Plug.dj room](https://plug.dj/nightb
 Rules may be changed at any time. Ignorance doesn't protect from punishment.
  
 ### Quick Links
-* **This Page:** https://git.io/vhVS5
-* **Song Rules:** https://git.io/vhVS5#song-rules
-* **Skipping:** https://git.io/vhVS5#song-skipping
-* **Producers & Promoters:** https://git.io/vhVS5#producers-and-promoters
-* **Community Guidelines:** https://git.io/vhVS5#community-guidelines
-* **Do Nots:** https://git.io/vhVS5#do-nots
-* **SFW Policy:** https://git.io/vhVS5#sfw-policy
-* **Asking for skips:** https://git.io/vhVS5#asking-for-skips
-* **Bad-mouthing songs:** https://git.io/vhVS5#bad-mouthing-songs
+* **This Page:** https://git.io/vhVNE
+* **Song Rules:** https://git.io/vhVNE#song-rules
+* **Skipping:** https://git.io/vhVNE#song-skipping
+* **Producers & Promoters:** https://git.io/vhVNE#producers-and-promoters
+* **Community Guidelines:** https://git.io/vhVNE#community-guidelines
+* **Do Nots:** https://git.io/vhVNE#do-nots
+* **SFW Policy:** https://git.io/vhVNE#sfw-policy
+* **Asking for skips:** https://git.io/vhVNE#asking-for-skips
+* **Bad-mouthing songs:** https://git.io/vhVNE#bad-mouthing-songs
  
 ## Song Rules
 The staff will skip songs at their own discretion following these rules.  
