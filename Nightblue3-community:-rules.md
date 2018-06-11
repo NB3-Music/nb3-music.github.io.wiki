@@ -1,4 +1,4 @@
-# Plug.DJ room rules
+# Plug.DJ rules
 These are the rules and guidelines for the [Plug.dj room](https://plug.dj/nightblue).  
 Rules may be changed at any time. Ignorance doesn't protect from punishment.
  
@@ -17,7 +17,7 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
 The staff will skip songs at their own discretion following these rules.  
 A song must follow **all** rules to be acceptable. That means Nightcore and AMVs have to be in-genre!
 * Genres: **EDM**, **Trap**, and **Chill*
-    * **Hardstyle and Hardcore** are NOT allowed.
+    * **Hardstyle** are NOT allowed.
     * **Nightcore** is allowed.
 * **Bass-Boosted** songs will be skipped - Please use a normal version of the song.
     * Songs with bass added are not an issue. Songs that require the volume to be adjusted to hear the song normally, are.
