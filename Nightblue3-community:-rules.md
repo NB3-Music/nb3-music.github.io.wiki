@@ -18,6 +18,7 @@ The staff will skip songs at their own discretion following these rules.
 A song must follow **all** rules to be acceptable. That means Nightcore and AMVs have to be in-genre!
 * Genres: **EDM**, **Trap**, and **Chill*
     * **Hardstyle** are NOT allowed.
+    * **Hardcore** is allowed as long it is not too **hard** 
     * **Nightcore** is allowed.
 * **Bass-Boosted** songs will be skipped - Please use a normal version of the song.
     * Songs with bass added are not an issue. Songs that require the volume to be adjusted to hear the song normally, are.
