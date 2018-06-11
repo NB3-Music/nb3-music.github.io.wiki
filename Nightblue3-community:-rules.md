@@ -1,4 +1,4 @@
-# Nightblue3 Plug.DJ Room Rules
+# Plug.DJ room rules
 These are the rules and guidelines for the [Plug.dj room](https://plug.dj/nightblue).  
 Rules may be changed at any time. Ignorance doesn't protect from punishment.
  
