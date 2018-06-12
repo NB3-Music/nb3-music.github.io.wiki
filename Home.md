@@ -13,6 +13,6 @@ The Nightblue3 Community has a few other places to hang out.
 * Facebook: https://www.facebook.com/Nightblue3LoL
 * Twitter: https://twitter.com/nightbloo
 * YouTube: 
-    * Stream highlights: https://www.youtube.com/user/Nightblue3
+    * Gaming channel: https://www.youtube.com/user/Nightblue3
     * NB3 Music: https://www.youtube.com/channel/UCe55Gy-hFDvLZp8C8BZhBnw
 * Plug.dj: https://plug.dj/nightblue
