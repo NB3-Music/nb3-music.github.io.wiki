@@ -16,3 +16,4 @@ You can also find Nightblue3 community in:
     * Gaming channel: https://www.youtube.com/user/Nightblue3
     * NB3 Music: https://www.youtube.com/channel/UCe55Gy-hFDvLZp8C8BZhBnw
 * Plug.dj: https://plug.dj/nightblue
+* Discord: https://discord.me/page/nb3
