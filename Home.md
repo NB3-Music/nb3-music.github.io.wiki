@@ -1,4 +1,4 @@
-# Welcome to the Nightblue3 Plug/Music Community
+# Welcome to the Nightblue3 Plug.DJ/Music Community
 
 Nightblue3 is a streamer on twitch: http://www.twitch.tv/nightblue3
 
