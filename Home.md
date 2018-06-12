@@ -8,7 +8,7 @@ We have a Plug.DJ room where you can come to listen to and play music.
 The plug community has its own [[rules|Community Rules]] check them out.
 
 ### Other Places around the web
-The Nightblue3 Community has a few other places to hang out.
+You can also find Nightblue3 community in:
 * Twitch: http://www.twitch.tv/nightblue3
 * Facebook: https://www.facebook.com/Nightblue3LoL
 * Twitter: https://twitter.com/nightbloo
