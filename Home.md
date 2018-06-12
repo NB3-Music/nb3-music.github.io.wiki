@@ -5,7 +5,7 @@ Nightblue3 is a streamer on twitch: http://www.twitch.tv/nightblue3
 ### [Plug.DJ](https://plug.dj/nightblue)
 We have a Plug.DJ room where you can come to listen to and play music.
 
-The plug community has a few [[rules|Community Rules]] check them out.
+The plug community has its own [[rules|Community Rules]] check them out.
 
 ### Other Places around the web
 The Nightblue3 Community has a few other places to hang out.
