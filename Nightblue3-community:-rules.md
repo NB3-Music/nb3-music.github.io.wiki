@@ -54,10 +54,11 @@ If there are too many skips staff will lock the queue. Only resident DJs and abo
 #### Off stream:
 Songs that reach a certain "Meh" threshold will be skipped by the staff.  
 These thresholds are based on the number of users:
-* 0 - 100 users:  5 Meh
-* 101 - 250 users: 10 Meh
-* 251 - 500 users: 15 Meh
-* 501+ users: 20 Meh
+*   0 - 100 users:  5 Mehs
+* 101 - 150 users: 7  Mehs
+* 151 - 250 users: 10 Mehs
+* 251 - 500 users: 15 Mehs
+* 501+      users: 20 Mehs
  
 ### Producers and Promoters
 **Producers** playing their own music are not allowed. (This includes if the person playing the song had any part of the creation of the song)
