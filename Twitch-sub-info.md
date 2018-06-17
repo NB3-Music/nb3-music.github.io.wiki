@@ -4,7 +4,6 @@ We give NightBlue3 twitch subs Resident DJ (RDJ) in our Plug.DJ room. If you are
 
 Being a Resident DJ has some perks:
 * Can play in locked queues.
-* Bot command cooldowns are only 30 seconds.
 * Get to use RDJ only bot commands.
 * Keep RDJ even if you are no longer a twitch subscriber.
 * Get a poro icon in our Room CSS.
