@@ -93,7 +93,7 @@ Please refrain from doing any of the following:
 ### SFW Policy
 We want to keep our community **SFW** (Safe For Work). So songs, their thumbnails, chat messages, and user profiles deemed **NSFW** (Not Safe For Work) are not allowed!
 > **NSFW**: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.  
-Banned NSFW channels: WaifuWednesday, HentaiDude  
+Banned NSFW channels: HentaiDude  
 Breaking the SFW policy will likely result in a permanent ban from the community.
  
 ### Asking for skips
