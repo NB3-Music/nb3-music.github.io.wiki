@@ -86,9 +86,10 @@ Please refrain from doing any of the following:
 * Harassing/disrespecting other users.
 * Using automated text bots or scripts.
 * Baiting or encouraging other users into breaking rules.
-* Advertising another Plug.DJ community. (This will result in an immediate ban with no warning)
+* Advertising another Plug.DJ community.
 * Advertising other music sites.
 * Using multiple accounts to gain advantages. (playing more songs, giving multiple props)
+* Using Meh on every song.
  
 ### SFW Policy
 We want to keep our community **SFW** (Safe For Work). So songs, their thumbnails, chat messages, and user profiles deemed **NSFW** (Not Safe For Work) are not allowed!
