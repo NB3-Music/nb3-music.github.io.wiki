@@ -90,6 +90,7 @@ Please refrain from doing any of the following:
 * Advertising other music sites.
 * Using multiple accounts to gain advantages. (playing more songs, giving multiple props)
 * Using Meh on every song.
+* only queuing same small playlist unless you keep updating it.(to avoid same songs being played all the time)    
  
 ### SFW Policy
 We want to keep our community **SFW** (Safe For Work). So songs, their thumbnails, chat messages, and user profiles deemed **NSFW** (Not Safe For Work) are not allowed!
